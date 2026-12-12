@@ -38,6 +38,6 @@
 - **Endpoint Security & EDR:** Crowdstrike Falcon, SentinelOne, Volatility 3 Memory Forensics
 - **Security Scripting & OS:** Linux Bash CLI, Python, Windows Active Directory, pfSense
 
----
+----
 
 *This portfolio is cryptographically synced and verified via [InfoSecLabs SOC Platform](https://infoseclabs.io).*
